@@ -116,3 +116,28 @@ Describe the steps performed in a UML use case.
 A sequence diagram is a type of intera jon diagram because it describes how- and in what order a group of objects works together. These diagrams are used by software developers and business professionals to understand requirements for
 Thus the project to develop Hospital Management system was developed using Star UML Software is done successfully.
 
+a new system or to document an existing process. Sequence diagrams are sometimes known as event diagrams or event scenarios.
+
+
+# BENEFITS OF SEQUENCE DIAGRAM
+
+Sequence diagrams can be useful references for businesses and other organizations. Try drawing a sequence diagram to:
+
+Represent the details of UML use cases.
+
+Model the logic of a sophisticated procedure, function, or operation. See how objects and components interact with each other to complete a process.
+
+Plan and understand the detailed functionality of an existing or future scenario.
+
+<img width="790" height="594" alt="image" src="https://github.com/user-attachments/assets/d598e061-90cd-46fe-87cd-360e92e7fe9c" />
+
+
+
+
+# RESULT
+
+Thus the project to develop Hospital Management system was developed using Star UML Software is done successfully.
+
+
+
+
